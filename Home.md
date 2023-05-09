@@ -1,10 +1,11 @@
+
+![mementedov3](https://github.com/Medvegalis/ProjectP/assets/98412351/31fc0c8a-fb53-419e-adb4-0279c3b57604)
+
 # Welcome to the ProjectP wiki!
 
 ***
 
 This Wiki has contents of such information:
-
-![mementedov3](https://github.com/Medvegalis/ProjectP/assets/98412351/33ee6d36-4ca6-438d-b8e1-c0aced081dff)
 
 1) Main content of the game
 2) Enemies
