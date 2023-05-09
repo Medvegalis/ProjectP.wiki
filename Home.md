@@ -1,6 +1,6 @@
 # Welcome to the ProjectP wiki!
 
-
+***
 
 This Wiki has contents of such information: 
 
@@ -16,6 +16,7 @@ This Wiki has contents of such information:
 Each of the topics are covered in their corresponding pages
 
 This project is called _ProjectP_ and is being developed by 3 KTU students: 
+![mementedov3](https://github.com/Medvegalis/ProjectP/assets/98412351/f5c03682-8560-4deb-ba85-db1620abf664)
 
 1) Mantas Medėkša
 2) Tomas Krulikauskas
