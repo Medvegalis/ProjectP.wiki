@@ -20,4 +20,6 @@ The main objects that you can encounter in this game are enemies, props and enem
 * Skills (Available at that current run)
 * Props (tables, barrels, light lamps)
 
+![image](https://github.com/Medvegalis/ProjectP/assets/98412351/eff6142d-f5f8-4af9-9c82-f103b359628a)
+
 ***
