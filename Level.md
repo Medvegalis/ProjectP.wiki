@@ -15,3 +15,12 @@ In order to generate the level, multiple algorithms are being used in cojunction
 
 The culmination of all these algorithms is a result - a generated level layout that is traversable by the player and that has potential for room systems, different implementations and prefab placement
 
+***
+
+## Prefab placement
+
+There are items scattered along the entire level layout: tables, barrels, torches. This is achieved by calculating all neighbour positions and corridors, in order to make the level traversable and not blocked by the item.
+
+![image](https://github.com/Medvegalis/ProjectP/assets/98412351/5b5d6c14-3fd9-41b9-b9f7-26f6eff471f9)
+
+
