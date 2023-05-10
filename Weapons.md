@@ -1,0 +1,1 @@
+This page will give brief overview about the weapons that the player can use in this game.
