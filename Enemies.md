@@ -20,3 +20,7 @@ Ranged slime has AK-47 capable of damaging the player from distance. This enemy 
 
 ## Boss (slime king)
 
+The slime king can spawn minions - regular slimes at regular intervals that will follow the player and try to attack him. The king himself has 2 stages, the starting one where he shoots in a simple pattern and after losing some amount of health, he will change to the second stage, where he shoots in a different pattern. The boss is located in a seperate level, to which the player is teleported after finding the portal.
+
+
+***
