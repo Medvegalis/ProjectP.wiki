@@ -24,4 +24,6 @@ Damage is an attribute that is applied to the weapons. Meaning, if you increase 
 
 Speed is an attribute that is applied to the player movement. This is not applied to the dashes. This is applied to the regular movement of the character.
 
+***
+
 ![image](https://github.com/Medvegalis/ProjectP/assets/98412351/70e06be8-724b-4d68-854e-b93d172ce3a7)
