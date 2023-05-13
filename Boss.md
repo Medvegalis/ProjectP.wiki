@@ -8,7 +8,7 @@ The boss has multiple functions
 Now we will go more in depth about these sections
 
 ***
-
+![image](https://github.com/Medvegalis/ProjectP/assets/46862488/9d887fe2-1836-49a2-9813-1867bb19fa50)
 ## Boss Stages
 
 The boss has 3 stages, that we define as such:
