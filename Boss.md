@@ -16,8 +16,7 @@ The boss has 3 stages, that we define as such:
 2. Second is the "First stage". This stage consists of 3 patterns. The attack delay is equal to 1s. These patters have different bullet numbers: 3, 7, 10.
 3. Third is the "Second stage" which is the final stage. This stage also consists of 3 patterns. The attack delay is decreased to 0.5s. These patters have different bullet numbers: 10, 5, 20.
 
-The boss will shoot such patterns according to the stage that the boss is currently in
-
+These stages except the first one change according to the health of the boss. Second stage is active when the boss health is higher than 50%. Third stage is started after the health of the boss drops below 50% and until he is defeated.
 ***
 
 ## Minion spawn
