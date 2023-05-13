@@ -1,7 +1,7 @@
 This page will give a brief overview about the boss. After the player has encountered the portal, he/she will be teleported to the boss level
 The boss has multiple functions
 
-* Shooting pattern (stages)
+* Boss stages
 * Minion spawning
 * Health bar
 
@@ -9,11 +9,12 @@ Now we will go more in depth about these sections
 
 ***
 
-## Shooting patterns
+## Boss Stages
 
-The boss has 2 sets of shooting patterns, that we define as such:
-* Snowflake pattern
-* Circle pattern
+The boss has 3 stages, that we define as such:
+1. First is the "Waiting to start". The boss shoots 2 bullets to the sides 3 times. After moving them closer to each other. The boss does not take damage during this stage.
+2. Second is the "First stage". This stage consists of 3 patterns. The attack delay is equal to 1s These patters have different bullet numbers: 3,7,10.
+3. Third is the "Second stage" which is the final stage. This stage also consists of 3 patterns. The attack delay is decreased to 0.5s
 
 The boss will shoot such patterns according to the stage that the boss is currently in
 
