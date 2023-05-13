@@ -15,5 +15,5 @@ By default, the player has 2 health points that can be upgraded permanently in t
 
 ***
 
-The player has two modes of traversin the level: _walking_ and _dashing_. Walking is the standard way of moving by user input _WASD_, dash is more special in that it introduces invincibility frames. Dash is initiated by user input _Shift_. Dash is used to gain invincibility frames and to move across one axis in flash motion.
+The player has two modes of traversing the level: _walking_ and _dashing_. Walking is the standard way of moving by user input _WASD_, dash is more special in that it introduces invincibility frames. Dash is initiated by user input _Shift_. Dash is used to gain invincibility frames and to move across one axis in flash motion.
 
