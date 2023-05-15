@@ -18,6 +18,9 @@ This Wiki has contents of such information:
 
 Each of the topics are covered in their corresponding pages
 
+Testing:
+https://ktuedu-my.sharepoint.com/:w:/g/personal/simsku2_ktu_lt/Eccv1jo2kcpLnFvkfQNEx-QBY0Q_hdvPsKbWiOOwIF9Pqg?e=oOHFor
+
 This project is called _ProjectP_ and is being developed by 3 KTU students: 
 
 1) Mantas Medėkša
